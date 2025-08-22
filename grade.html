@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade System</title>
+  </head>
+  <body>
+    <script>
+     
+function calculateGrade(marks) {
+  if (marks >= 90) {
+    return "Grade A";
+  } else if (marks >= 75) {
+    return "Grade B";
+  } else if (marks >= 60) {
+    return "Grade C";
+  } else {
+    return "Fail";
+  }
+}
+
+
+for (let i = 1; i <= 3; i++) {
+  let name = prompt("Enter student " + i + " name:");
+  let marks = Number(prompt("Enter marks (out of 100) for " + name + ":"));
+
+  let grade = calculateGrade(marks);
+  console.log(name + " got " + grade);
+}
+
+
+
+    </script>
+  </body>
+</html>
